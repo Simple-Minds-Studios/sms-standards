@@ -22,3 +22,7 @@ The underlying presence should remain recognizable.
 ## Public presentation
 
 https://simple-minds-studios.github.io/sms-standards/
+
+## Studio website
+
+[Simple Minds Studios](https://simplemindsstudios.com/)
